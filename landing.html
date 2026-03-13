@@ -776,233 +776,112 @@
 
     <!-- Sección Solución -->
 
-    <section id="metodo" class="jarallax py-20 md:py-32 relative overflow-hidden bg-primary-gray">
+    <section id="metodo" class="jarallax py-20 md:py-32 relative overflow-hidden" style="background-color: #d6d0cb;">
 
         <!-- Textura subida por el usuario -->
+        <img class="jarallax-img opacity-10 mix-blend-multiply" src="multimedia/textura.jpeg" alt="Textura de fondo">
 
-        <img class="jarallax-img opacity-20 mix-blend-lighten" src="multimedia/textura.jpeg" alt="Textura de fondo">
+        <!-- Difuminado superior -->
+        <div class="absolute top-0 left-0 w-full h-32 bg-gradient-to-b from-primary-dark to-transparent z-10 pointer-events-none"></div>
 
-
-
-        <!-- Difuminado superior (fusión con anterior) -->
-
-        <div
-            class="absolute top-0 left-0 w-full h-32 bg-gradient-to-b from-primary-dark to-transparent z-10 pointer-events-none">
-
-        </div>
-
-
-
-        <!-- Elementos decorativos animados (líneas y puntos) -->
-
-        <div class="absolute top-20 left-0 w-32 md:w-64 h-px bg-primary-accent/40" data-aos="slide-right"
-            data-aos-duration="1500" data-aos-offset="0"></div>
-
-        <div class="absolute bottom-40 right-0 w-48 md:w-96 h-px bg-primary-accent/20" data-aos="slide-left"
-            data-aos-duration="1500"></div>
-
-        <div class="absolute top-1/3 right-10 w-2 h-2 rounded-full bg-primary-accent/60" data-aos="zoom-in"
-            data-aos-duration="1500" data-aos-delay="500"></div>
-
-        <div class="absolute bottom-1/4 left-10 w-3 h-3 rounded-full bg-primary-accent/60" data-aos="zoom-in"
-            data-aos-duration="1500" data-aos-delay="200"></div>
-
-
-
-        <div
-            class="absolute right-[-10%] bottom-0 w-1/2 h-1/2 bg-primary-accent/10 blur-[130px] rounded-full pointer-events-none z-10">
-
-        </div>
-
-
+        <!-- SVG Starburst definition -->
+        <svg class="hidden">
+            <defs>
+                <clipPath id="starburst" clipPathUnits="objectBoundingBox">
+                    <path d="M0.5 0 L0.56 0.17 L0.67 0.02 L0.63 0.2 L0.79 0.1 L0.7 0.27 L0.88 0.22 L0.75 0.35 L0.95 0.35 L0.79 0.43 L0.98 0.48 L0.8 0.5 L0.98 0.52 L0.79 0.57 L0.95 0.65 L0.75 0.65 L0.88 0.78 L0.7 0.73 L0.79 0.9 L0.63 0.8 L0.67 0.98 L0.56 0.83 L0.5 1 L0.44 0.83 L0.33 0.98 L0.37 0.8 L0.21 0.9 L0.3 0.73 L0.12 0.78 L0.25 0.65 L0.05 0.65 L0.21 0.57 L0.02 0.52 L0.2 0.5 L0.02 0.48 L0.21 0.43 L0.05 0.35 L0.25 0.35 L0.12 0.22 L0.3 0.27 L0.21 0.1 L0.37 0.2 L0.33 0.02 L0.44 0.17 Z"/>
+                </clipPath>
+            </defs>
+        </svg>
 
         <div class="container mx-auto px-4 max-w-6xl relative z-20">
 
-            <div class="flex flex-col lg:flex-row items-center gap-12 md:gap-20">
+            <!-- Header: título destacado con highlight -->
+            <div class="mb-16 md:mb-24" data-aos="fade-down" data-aos-duration="1000">
+                <span class="inline-block px-3 py-1.5 font-display text-sm md:text-base font-extrabold uppercase tracking-wider text-[#2A1A20]" style="background-color: #c8e84d;">
+                    Tu marca,
+                </span>
+                <span class="inline-block px-3 py-1.5 font-display text-sm md:text-base font-extrabold uppercase tracking-wider text-[#2A1A20] mt-1" style="background-color: #c8e84d;">
+                    optimizada.
+                </span>
+            </div>
 
-                <!-- Text Content -->
+            <!-- Milestone Timeline -->
+            <div class="space-y-8 md:space-y-0 md:grid md:grid-cols-[minmax(120px,200px)_1fr_auto_1fr] md:gap-y-12 items-center">
 
-                <div class="w-full lg:w-5/12">
-
-                    <span data-aos="fade-right"
-                        class="text-primary-accent text-sm font-bold tracking-widest uppercase block mb-3">El
-
-                        Reboot</span>
-
-                    <h2 data-aos="slide-right" data-aos-delay="100"
-                        class="font-display text-4xl md:text-5xl font-extrabold text-[#2A1A20] mb-6 leading-tight">Tu
-                        marca,
-
-                        optimizada.</h2>
-
-                    <p data-aos="slide-right" data-aos-delay="200" class="text-lg text-[#4A2A35] mb-8 leading-relaxed">
-
-                        Tiene archivos valiosos, pero está lleno de procesos lentos que no la dejan correr a máxima
-
-                        velocidad.
-
-                        Nosotros no borramos el disco duro; <span
-                            class="text-[#2A1A20] border-b border-primary-accent pb-0.5">hacemos un reboot
-
-                            estratégico</span>.
-
-                    </p>
-
-
-
-                    <div data-aos="zoom-in" data-aos-delay="400"
-                        class="border-l-2 border-primary-accent pl-6 py-4 mb-10 bg-gradient-to-r from-primary-accent/10 to-transparent rounded-r-lg">
-
-                        <p class="text-[#2A1A20] text-base md:text-lg font-medium">
-
-                            <span class="text-primary-accent font-bold">Iniciando optimización</span><br>
-
-                            <span class="text-[#4A2A35] text-sm md:text-base font-light block mt-1">Rescatando el
-
-                                propósito original de tu marca.</span>
-
-                        </p>
-
+                <!-- Step 1 -->
+                <div class="font-display text-5xl md:text-7xl lg:text-8xl font-extrabold text-[#2A1A20] lowercase leading-none" data-aos="fade-right" data-aos-duration="800">
+                    limpiar
+                </div>
+                <div class="hidden md:block h-px mx-4" style="background-color: #3a2a30;"></div>
+                <div class="flex items-center gap-5 md:gap-6" data-aos="zoom-in" data-aos-delay="200" data-aos-duration="600">
+                    <div class="w-14 h-14 md:w-16 md:h-16 flex-shrink-0 flex items-center justify-center font-display font-extrabold text-lg md:text-xl text-[#2A1A20]" style="background-color: #c8e84d; clip-path: url(#starburst);">
+                        1
                     </div>
-
-
-
-                    <div data-aos="fade-up" data-aos-delay="400">
-
-                        <button onclick="openContactModal()"
-                            class="btn-outline-accent w-full md:w-auto px-8 py-3 rounded-full text-sm font-bold uppercase tracking-widest hover:bg-primary-accent hover:text-white transition-all shadow-lg shadow-primary-accent/20">
-
-                            Iniciar Proceso
-
-                        </button>
-
-                    </div>
-
+                </div>
+                <div class="pl-4 md:pl-8" data-aos="fade-left" data-aos-delay="300" data-aos-duration="800">
+                    <h4 class="font-display font-bold text-[#2A1A20] text-lg md:text-xl mb-1">Limpiamos el ruido</h4>
+                    <p class="text-[#4A2A35] text-sm md:text-base leading-relaxed">Eliminamos lo que estorba o confunde en tu comunicación actual.</p>
                 </div>
 
-
-
-                <!-- Cards Grid -->
-
-                <div class="w-full lg:w-7/12 relative">
-
-                    <!-- Conexión visual detrás de las cards -->
-
-                    <div
-                        class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[80%] h-[80%] bg-primary-accent/10 rounded-full blur-[80px] hidden md:block mix-blend-screen">
-
+                <!-- Step 2 -->
+                <div class="font-display text-5xl md:text-7xl lg:text-8xl font-extrabold text-[#2A1A20] lowercase leading-none" data-aos="fade-right" data-aos-duration="800" data-aos-delay="100">
+                    optimizar
+                </div>
+                <div class="hidden md:block h-px mx-4" style="background-color: #3a2a30;"></div>
+                <div class="flex items-center gap-5 md:gap-6" data-aos="zoom-in" data-aos-delay="300" data-aos-duration="600">
+                    <div class="w-14 h-14 md:w-16 md:h-16 flex-shrink-0 flex items-center justify-center font-display font-extrabold text-lg md:text-xl text-[#2A1A20]" style="background-color: #c8e84d; clip-path: url(#starburst);">
+                        2
                     </div>
+                </div>
+                <div class="pl-4 md:pl-8" data-aos="fade-left" data-aos-delay="400" data-aos-duration="800">
+                    <h4 class="font-display font-bold text-[#2A1A20] text-lg md:text-xl mb-1">Optimizamos procesos</h4>
+                    <p class="text-[#4A2A35] text-sm md:text-base leading-relaxed">Afinamos tu estrategia para que sea clara, directa y eficiente.</p>
+                </div>
 
-
-
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 relative z-10">
-
-
-
-                        <div data-aos="flip-up" data-aos-delay="100"
-                            class="glass-panel p-8 group hover:border-primary-accent/50 transition-colors h-full">
-
-                            <div class="flex items-center gap-3 mb-4">
-
-                                <div
-                                    class="w-8 h-8 rounded-full bg-primary-accent/20 flex items-center justify-center text-primary-accent font-bold">
-
-                                    1</div>
-
-                                <h4 class="font-display font-bold text-[#2A1A20] text-xl">Limpiamos el ruido</h4>
-
-                            </div>
-
-                            <p class="text-[#4A2A35] text-base leading-relaxed">Eliminamos lo que estorba o confunde en
-
-                                tu comunicación actual.</p>
-
-                        </div>
-
-
-
-                        <div data-aos="flip-up" data-aos-delay="300"
-                            class="glass-panel p-8 group hover:border-primary-accent/50 transition-colors md:mt-12 h-full">
-
-                            <div class="flex items-center gap-3 mb-4">
-
-                                <div
-                                    class="w-8 h-8 rounded-full bg-primary-accent/20 flex items-center justify-center text-primary-accent font-bold">
-
-                                    2</div>
-
-                                <h4 class="font-display font-bold text-[#2A1A20] text-xl">Optimizamos procesos</h4>
-
-                            </div>
-
-                            <p class="text-[#4A2A35] text-base leading-relaxed">Afinamos tu estrategia para que sea
-
-                                clara, directa y eficiente.</p>
-
-                        </div>
-
-
-
-                        <div data-aos="flip-up" data-aos-delay="500"
-                            class="glass-panel p-8 group hover:border-primary-accent/50 transition-colors h-full">
-
-                            <div class="flex items-center gap-3 mb-4">
-
-                                <div
-                                    class="w-8 h-8 rounded-full bg-primary-accent/20 flex items-center justify-center text-primary-accent font-bold">
-
-                                    3</div>
-
-                                <h4 class="font-display font-bold text-[#2A1A20] text-xl">Quitamos el polvo</h4>
-
-                            </div>
-
-                            <p class="text-[#4A2A35] text-base leading-relaxed">Tomamos tu trayectoria y rescatamos tus
-
-                                mejores ideas y valores.</p>
-
-                        </div>
-
-
-
-                        <div data-aos="zoom-in" data-aos-delay="700"
-                            class="glass-panel p-8 border-primary-accent/60 bg-gradient-to-br from-primary-accent/20 to-primary-accent/5 group hover:from-primary-accent/30 hover:to-primary-accent/10 transition-colors md:mt-12 box-glow h-full shadow-lg shadow-primary-accent/10">
-
-                            <div class="flex items-center gap-3 mb-4">
-
-                                <div
-                                    class="w-8 h-8 rounded-full bg-primary-accent flex items-center justify-center text-white font-bold shadow-lg shadow-primary-accent/50">
-
-                                    4</div>
-
-                                <h4 class="font-display font-bold text-primary-accent text-xl text-glow">Encendemos la
-
-                                    máquina</h4>
-
-                            </div>
-
-                            <p class="text-[#2A1A20] text-base leading-relaxed">Para que, por fin, tu marca rinda como
-
-                                siempre soñaste y destaque.</p>
-
-                        </div>
-
+                <!-- Step 3 -->
+                <div class="font-display text-5xl md:text-7xl lg:text-8xl font-extrabold text-[#2A1A20] lowercase leading-none" data-aos="fade-right" data-aos-duration="800" data-aos-delay="200">
+                    rescatar
+                </div>
+                <div class="hidden md:block h-px mx-4" style="background-color: #3a2a30;"></div>
+                <div class="flex items-center gap-5 md:gap-6" data-aos="zoom-in" data-aos-delay="400" data-aos-duration="600">
+                    <div class="w-14 h-14 md:w-16 md:h-16 flex-shrink-0 flex items-center justify-center font-display font-extrabold text-lg md:text-xl text-[#2A1A20]" style="background-color: #c8e84d; clip-path: url(#starburst);">
+                        3
                     </div>
+                </div>
+                <div class="pl-4 md:pl-8" data-aos="fade-left" data-aos-delay="500" data-aos-duration="800">
+                    <h4 class="font-display font-bold text-[#2A1A20] text-lg md:text-xl mb-1">Quitamos el polvo</h4>
+                    <p class="text-[#4A2A35] text-sm md:text-base leading-relaxed">Tomamos tu trayectoria y rescatamos tus mejores ideas y valores.</p>
+                </div>
 
+                <!-- Step 4 -->
+                <div class="font-display text-5xl md:text-7xl lg:text-8xl font-extrabold text-[#2A1A20] lowercase leading-none" data-aos="fade-right" data-aos-duration="800" data-aos-delay="300">
+                    encender
+                </div>
+                <div class="hidden md:block h-px mx-4" style="background-color: #3a2a30;"></div>
+                <div class="flex items-center gap-5 md:gap-6" data-aos="zoom-in" data-aos-delay="500" data-aos-duration="600">
+                    <div class="w-14 h-14 md:w-16 md:h-16 flex-shrink-0 flex items-center justify-center font-display font-extrabold text-lg md:text-xl text-[#2A1A20]" style="background-color: #c8e84d; clip-path: url(#starburst);">
+                        4
+                    </div>
+                </div>
+                <div class="pl-4 md:pl-8" data-aos="fade-left" data-aos-delay="600" data-aos-duration="800">
+                    <h4 class="font-display font-bold text-[#2A1A20] text-lg md:text-xl mb-1">Encendemos la máquina</h4>
+                    <p class="text-[#4A2A35] text-sm md:text-base leading-relaxed">Para que, por fin, tu marca rinda como siempre soñaste y destaque.</p>
                 </div>
 
             </div>
 
+            <!-- CTA al final -->
+            <div class="mt-16 md:mt-24 text-center" data-aos="fade-up" data-aos-delay="700" data-aos-duration="800">
+                <button onclick="openContactModal()"
+                    class="inline-block px-10 py-4 rounded-full text-sm font-bold uppercase tracking-widest transition-all border-2 border-[#2A1A20] text-[#2A1A20] hover:text-white hover:border-primary-accent hover:bg-primary-accent shadow-lg hover:shadow-primary-accent/30">
+                    Iniciar Proceso
+                </button>
+            </div>
+
         </div>
 
-
-
-        <!-- Difuminado inferior hacia el negro profundo -->
-
-        <div
-            class="absolute bottom-0 left-0 w-full h-32 bg-gradient-to-t from-primary-dark to-transparent z-30 pointer-events-none">
-
-        </div>
+        <!-- Difuminado inferior -->
+        <div class="absolute bottom-0 left-0 w-full h-32 bg-gradient-to-t from-primary-dark to-transparent z-30 pointer-events-none"></div>
 
     </section>
 
